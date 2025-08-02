@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Just Perfect Solutionz</title>
+    <link rel="stylesheet" href="normalize.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="all.min.css" />
+    <!-- Slick Carousel CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+    <style>
+      /* Center client images in the carousel */
+      .client-img-center {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <!-- <script>
+      (function () {
+        emailjs.init("5-FTq8AaynDN_Lp5z"); // Your public API key
+      })();
+    </script> -->
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init({
+          publicKey: "5-FTq8AaynDN_Lp5z",
+        });
+      })();
+    </script>
+
+    <!-- <script src="https://cdn.emailjs.com/dist/email.min.js"></script> -->
+
+    <style>
+      :root {
+        --main-color: #19c8fa; /* A vibrant blue */
+        --main-color-alt: #17839e; /* Darker shade for hover */
+        --text-dark: #333;
+        --text-light: #fff;
+        --bg-light: #f0f0f0; /* Lighter background for the section */
+        --shadow-light: rgba(0, 0, 0, 0.1);
+        --shadow-medium: rgba(0, 0, 0, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a href="/Sritharan/index.html#" class="logo">
+          <img src="img/jps2.png" alt="Company Logo" /> Just Perfect Solutionz
+        </a>
+        <nav>
+          <ul class="main-nav">
+            <li><a href="#">Home</a></li>
+            <li><a href="#article">Article</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li>
+              <a href="#services">Services</a>
+            </li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <!-- <li class="other-links-item">
+              <a href="#">Other Links</a>
+              <div class="mega-menu">
+                <ul class="links">
+                  <li>
+                    <a href="#services"
+                      ><i class="far fa-clipboard"></i> Services</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#testimonials"
+                      ><i class="far fa-comments"></i> Testimonials</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#gallery"><i class="far fa-images"></i> Gallery</a>
+                  </li>
+                  <li>
+                    <a href="#faqs"
+                      ><i class="far fa-question-circle"></i> FAQs</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </li> -->
+            <li class="contact-link"><a href="#contact-us">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="contact-modal-overlay" id="contactModal">
+      <div class="contact-modal-content">
+        <span class="close-button">&times;</span>
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+          <input
+            type="text"
+            id="firstName"
+            name="firstName"
+            placeholder="First Name"
+            required
+          />
+          <input
+            type="text"
+            id="lastName"
+            name="lastName"
+            placeholder="Last Name"
+            required
+          />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Email Address"
+            required
+          />
+          <input
+            type="tel"
+            id="mobileNumber"
+            name="mobileNumber"
+            placeholder="Mobile Number"
+            required
+          />
+          <button type="submit">Submit</button>
+        </form>
+        <p
+          id="form-message"
+          style="
+            display: none;
+            margin-top: 15px;
+            color: green;
+            font-weight: bold;
+          "
+        ></p>
+      </div>
+    </div>
+
+    <div class="landing">
+      <div class="container">
+        <div class="slider">
+          <div class="list">
+            <div class="item">
+              <div class="text-content">
+                <h1>Innovative Solutions for Your Business Growth</h1>
+                <p>
+                  Empower your business with cutting-edge technology and
+                  tailored strategies designed to accelerate your success. Our
+                  expert team is committed to delivering solutions that drive
+                  growth and efficiency.
+                </p>
+                <a href="#services" class="btn-primary">Learn More</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="text-content">
+                <h1>Your Trusted Partner in Digital Transformation</h1>
+                <p>
+                  Transform your business with our comprehensive digital
+                  services. From web development to advanced analytics, we help
+                  you navigate the digital landscape and stay ahead of the
+                  competition.
+                </p>
+                <a href="#contact-us" class="btn-primary">Get a Quote</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="text-content">
+                <h1>Crafting Experiences That Inspire</h1>
+                <p>
+                  We create engaging and impactful digital experiences that
+                  resonate with your audience. Our approach blends creativity
+                  with functionality, ensuring your brand leaves a lasting
+                  impression.
+                </p>
+                <a href="#gallery" class="btn-primary">View Our Work</a>
+              </div>
+            </div>
+          </div>
+          <div class="buttons">
+            <button id="prev" aria-label="Previous Slide">&lt;</button>
+            <button id="next" aria-label="Next Slide">&gt;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <h2 class="main-title gallery-heading">Gallery</h2>
+      <div class="container">
+        <div class="box">
+          <div class="image">
+            <a href="img/gal1.png" target="_blank">
+              <img src="img/ecom1.jpg" alt="E-commerce website" />
+            </a>
+            <p>E-commerce website</p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <a href="img/edu1.webp" target="_blank">
+              <img src="img/edu1.jpg" alt="Educational website" />
+            </a>
+            <p>Educational website</p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <a href="img/photo2.png" target="_blank">
+              <img src="img/portfolio1.jpg" alt="Personal portfolio" />
+            </a>
+
+            <p>Personal portfolio</p>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="image">
+            <a href="img/busi4.jpg" target="_blank">
+              <img src="img/business1.png" alt="Business website" />
+            </a>
+            <p>Business website</p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <a href="img/agri4.webp" target="_blank">
+              <img src="img/agri1.png" alt="Agriculture website" />
+            </a>
+            <p>Agriculture website</p>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <a href="img/matr1.jpg" target="_blank">
+              <img src="img/matrimonial.jpg" alt="Matrimony website" />
+            </a>
+            <p>Matrimony website</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonials" id="testimonials">
+      <h2 class="main-title">Testimonials</h2>
+      <div class="container">
+        <div class="box">
+          <img src="img/pro1.jpg" alt="Jaya Prakash" />
+          <h3>Jaya Prakash</h3>
+          <span class="title"
+            >Founder of Just Perfect Solutionz, Developer, Business
+            Analyst</span
+          >
+          <div class="rate">
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p>
+            The Founder and CEO of the company. They not only understood our
+            vision but also provided valuable insights that enhanced our
+            project. Their dedication and skills made all the difference.
+          </p>
+        </div>
+        <div class="box">
+          <img src="img/pro2.jpg" alt="Suba" />
+          <h3>Suba</h3>
+          <span class="title">Co-founder</span>
+          <div class="rate">
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p>
+            This aspect of the role involves high-level decision-making as well
+            as the ability to identify areas where it benefits the company to
+            bring in new personnel. The ability to inspire and lead teams helps
+            companies scale up as their market share increases and helps hire
+            and retain staff members who are dedicated to the company's success.
+          </p>
+        </div>
+        <div class="box">
+          <img src="img/pro3.jpg" alt="Syed" />
+          <h3>Syed</h3>
+          <span class="title">Internal Business Manager</span>
+          <div class="rate">
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="filled fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p>
+            "They tackled complex challenges with ease and delivered a robust
+            application that exceeded our expectations. A true asset to our
+            team!
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="services" id="services">
+      <h2 class="main-title">Our Services</h2>
+      <div class="container">
+        <div class="box">
+          <i class="fas fa-globe-americas"></i>
+          <h3>Web Development</h3>
+          <div class="info">
+            <a href="/Sritharan/articles/services/web-development.html">Details</a>
+          </div>
+        </div>
+        <div class="box">
+          <i class="fas fa-laptop-code"></i>
+          <h3>UI/UX Design</h3>
+          <div class="info">
+            <a href="/Sritharan/articles/services/ui-ux-design.html">Details</a>
+          </div>
+        </div>
+        <div class="box">
+          <i class="fas fa-laptop-code"></i>
+          <h3>Digital Marketing & SEO</h3>
+          <div class="info">
+            <a href="/Sritharan/articles/services/digital-marketing-seo.html">Details</a>
+          </div>
+        </div>
+        <div class="box">
+          <i class="fas fa-laptop-code"></i>
+          <h3>E-commerce Solutions</h3>
+          <div class="info">
+            <a href="/Sritharan/articles/services/ecommerce-solutions.html">Details</a>
+          </div>
+        </div>
+        <div class="box">
+          <i class="fas fa-laptop-code"></i>
+          <h3>Mobile App Development</h3>
+          <div class="info">
+            <a href="/Sritharan/articles/services/mobile-app-development.html">Details</a>
+          </div>
+        </div>
+        <div class="box">
+          <i class="fas fa-laptop-code"></i>
+          <h3>Custom Software Development</h3>
+          <div class="info">
+            <a href="/Sritharan/articles/services/custom-software-development.html">Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="clients-page" id="clients-page">
+      <h2 class="main-title">Our Valued Clients</h2>
+      <div class="container">
+        <div class="clients-carousel">
+          <div class="client-item">
+            <img src="img/client1.png" alt="Tech Solutions Inc. Logo" class="client-img-center" />
+            <h3>Tech Solutions Inc.</h3>
+            <p>Leading innovations in AI and software development.</p>
+          </div>
+          <div class="client-item">
+            <img src="img/client2.png" alt="Global Retail Group Logo" class="client-img-center" />
+            <h3>Global Retail Group</h3>
+            <p>Transforming online shopping experiences worldwide.</p>
+          </div>
+          <div class="client-item">
+            <img src="img/client3.png" alt="MediCare Systems Logo" class="client-img-center" />
+            <h3>MediCare Systems</h3>
+            <p>Providing advanced healthcare technology solutions.</p>
+          </div>
+          <div class="client-item">
+            <img src="img/client4.png" alt="Nexus Academy Logo" class="client-img-center" />
+            <h3>Nexus Academy</h3>
+            <p>Pioneering digital learning platforms for future generations.</p>
+          </div>
+          <div class="client-item">
+            <img src="img/client5.png" alt="Apex Finance Corp. Logo" class="client-img-center" />
+            <h3>Apex Finance Corp.</h3>
+            <p>Securing and simplifying financial operations for businesses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="spikes"></div>
+
+    <div class="article" id="article">
+      <h2 class="main-title">Articles</h2>
+      <div class="container">
+        <div class="box">
+          <img src="img/art1.jpg" alt="Empowering Your Digital Presence" />
+          <div class="content">
+            <h3>Empowering Your Digital Presence with JPS</h3>
+            <p>
+              In today's rapidly evolving digital landscape, having a strong
+              online presence is crucial for businesses and individuals alike.
+              Learn key trends and strategies for success.
+            </p>
+          </div>
+          <div class="info">
+            <a href="articles/digital-presence-jps.html">Read More</a>
+            <i class="fa-solid fa-right-long"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="img/art2.jpg" alt="Web Design Trends Article" />
+          <div class="content">
+            <h3>Unlock Growth: The Power of a Website for Your Business</h3>
+            <p>
+              Discover the latest web design, typography, and technology trends
+              for 2025 that can empower your business's online presence.
+            </p>
+          </div>
+          <div class="info">
+            <a href="articles/website-power.html">Read More</a>
+            <i class="fa-solid fa-right-long"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="img/art3.jpg" alt="SEO Strategies Article" />
+          <div class="content">
+            <h3>SEO: Your Secret Weapon for Online Success</h3>
+            <p>
+              Master keyword research, on-page optimization, technical SEO, and
+              link building to boost your website's visibility and drive organic
+              traffic.
+            </p>
+          </div>
+          <div class="info">
+            <a href="articles/seo-success.html">Read More</a>
+            <i class="fa-solid fa-right-long"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="img/art4.jpg" alt="Mobile First Design Article" />
+          <div class="content">
+            <h3>
+              Beyond Websites: Why Apps Are Essential for Modern Businesses
+            </h3>
+            <p>
+              Explore how AI, 5G, AR/VR, and IoT are shaping app development and
+              why mobile applications are crucial for today's dynamic business
+              landscape.
+            </p>
+          </div>
+          <div class="info">
+            <a href="articles/apps-for-business.html">Read More</a>
+            <i class="fa-solid fa-right-long"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="img/art5.jpg" alt="E-commerce Growth Article" />
+          <div class="content">
+            <h3>Level Up Your Business: The Power of Digital Marketing</h3>
+            <p>
+              Learn about essential digital marketing strategies like SEO,
+              content marketing, social media, and paid advertising to boost
+              your business growth.
+            </p>
+          </div>
+          <div class="info">
+            <a href="articles/digital-marketing.html">Read More</a>
+            <i class="fa-solid fa-right-long"></i>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="img/art6.jpg" alt="UI/UX Best Practices Article" />
+          <div class="content">
+            <h3>Why Choose Us: Your Success is Our Priority</h3>
+            <p>
+              Discover our expertise, cutting-edge solutions, commitment to
+              customization, and unwavering support that make us the ideal
+              partner for your business growth.
+            </p>
+          </div>
+          <div class="info">
+            <a href="articles/why-choose-us.html">Read More</a>
+            <i class="fa-solid fa-right-long"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="container">
+        <div class="footer-sections">
+          <div class="left-section">
+            <img
+              src="img/jps2.png"
+              alt="Just Perfect Solutionz Logo"
+              class="footer-logo"
+            />
+            <span class="company-name footer-company-name"
+              >Just Perfect Solutionz</span
+            >
+            <p>Contact: +91 9943712038</p>
+            <p>Gmail: contact@jpsolutionz.com</p>
+          </div>
+
+          <div class="list-item">
+            <div class="list">
+              <h3>Explore</h3>
+              <ul>
+                <li><a href="#article">Article</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+                <li><a href="#clients-page">Our Clients</a></li>
+              </ul>
+            </div>
+
+            <div class="list">
+              <h3>Follow Us</h3>
+              <ul class="media">
+                <li>
+                  <a
+                    href="https://instagram.com/the_developer.01"
+                    target="_blank"
+                    ><i class="fa-brands fa-square-instagram"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://facebook.com/thedeveloper03" target="_blank"
+                    ><i class="fa-brands fa-square-facebook"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://twitter.com/the_developer03" target="_blank"
+                    ><i class="fa-brands fa-square-x-twitter"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2025 <b>Just Perfect Solutionz</b> All Rights Reserved</p>
+        </div>
+      </div>
+    </div>
+
+    <a
+      href="https://wa.me/9943712038"
+      class="whatsapp-button floating-button"
+      target="_blank"
+    >
+      <img
+        src="img/whatsup1.png"
+        alt="WhatsApp"
+        class="whatsapp-icon"
+        height="60"
+        width="60"
+      />
+    </a>
+
+    <a
+      href="tel:+919943712038"
+      class="contact-button floating-button contact-link"
+    >
+      <img
+        src="img/phone1.png"
+        alt="Phone"
+        class="whatsapp-icon"
+        height="60"
+        width="60"
+      />
+    </a>
+
+    <script src="script.js"></script>
+    <!-- Slick Carousel JS -->
+    <script type="text/javascript" src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script>
+      $(document).ready(function(){
+        $('.clients-carousel').slick({
+          slidesToShow: 3,
+          slidesToScroll: 1,
+          autoplay: true,
+          autoplaySpeed: 0, // Instant pause/resume
+          speed: 3000,
+          cssEase: 'linear',
+          infinite: true,
+          arrows: false,
+          pauseOnHover: true, // Pause on hover
+          pauseOnFocus: true, // Pause on focus (accessibility)
+          draggable: true, // Allow mouse drag
+          swipe: true, // Allow touch swipe
+          responsive: [
+            {
+              breakpoint: 992,
+              settings: {
+                slidesToShow: 2
+              }
+            },
+            {
+              breakpoint: 600,
+              settings: {
+                slidesToShow: 1
+              }
+            }
+          ]
+        });
+      });
+    </script>
+  </body>
+</html>

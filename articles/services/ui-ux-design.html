@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Empowering Your Digital Presence with JPS - Just Perfect Solutionz
+    </title>
+    <link rel="stylesheet" href="../../normalize.css" />
+    <link rel="stylesheet" href="../../style.css" />
+    <link rel="stylesheet" href="../../all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+  /* Full-screen immersive article styling */
+  :root {
+    --main-color: #4361ee;  /* Vibrant blue */
+    --main-color-alt: #3a0ca3;  /* Deep purple */
+    --section-color: #f72585;  /* Pink accent */
+    --text-color: #2b2d42;  /* Dark blue-gray */
+    --light-bg: #f8f9fa;  /* Off-white */
+  }
+
+  .article-page {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 80px 10% 100px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    color: var(--text-color);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.8;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* Animated background elements */
+  .article-page::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 20% 30%, rgba(67, 97, 238, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(247, 37, 133, 0.08) 0%, transparent 40%);
+    z-index: -1;
+    animation: float 15s infinite alternate ease-in-out;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-20px) translateX(20px); }
+    100% { transform: translateY(0) translateX(0); }
+  }
+
+  /* Content container */
+  .article-content {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    padding: 60px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .article-content::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(
+      transparent 0deg,
+      transparent 90deg,
+      rgba(67, 97, 238, 0.1) 90deg,
+      rgba(67, 97, 238, 0.1) 180deg,
+      transparent 180deg,
+      transparent 270deg,
+      rgba(247, 37, 133, 0.1) 270deg,
+      rgba(247, 37, 133, 0.1) 360deg
+    );
+    animation: rotate 60s linear infinite;
+    z-index: -1;
+    opacity: 0.5;
+  }
+
+  @keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* Typography */
+  .article-page h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 30px;
+    background: linear-gradient(90deg, var(--main-color), var(--section-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+  }
+
+  .article-page h1::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--main-color), var(--section-color));
+    border-radius: 2px;
+  }
+
+  .article-page h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 60px 0 25px;
+    color: var(--main-color-alt);
+    position: relative;
+    padding-left: 25px;
+  }
+
+  .article-page h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 70%;
+    width: 8px;
+    background: linear-gradient(to bottom, var(--main-color), var(--section-color));
+    border-radius: 4px;
+  }
+
+  .article-page h3 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin: 40px 0 20px;
+    color: var(--section-color);
+    display: flex;
+    align-items: center;
+  }
+
+  .article-page h3::before {
+    content: '';
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background: var(--section-color);
+    border-radius: 50%;
+    margin-right: 12px;
+    box-shadow: 0 0 0 4px rgba(247, 37, 133, 0.2);
+  }
+
+  /* Align normal text to the left */
+  .article-page p,
+  .article-page ul,
+  .article-page ul li,
+  .article-page ol,
+  .article-page ol li {
+    text-align: left;
+  }
+
+  .article-page p {
+    font-size: 1.2rem;
+    line-height: 1.9;
+    margin-bottom: 1.5em;
+    color: #4a5568;
+  }
+
+  /* Lists */
+  .article-page ul {
+    list-style: none;
+    margin: 25px 0;
+    padding: 0;
+  }
+
+  .article-page ul li {
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+  }
+
+  .article-page ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 18px;
+    height: 18px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234361ee'%3E%3Cpath d='M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z'/%3E%3C/svg%3E") no-repeat center;
+    background-size: contain;
+    transform: scale(0);
+    transition: transform 0.3s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  }
+
+  .article-page ul li:hover::before {
+    transform: scale(1);
+  }
+
+  /* Images */
+  .article-cover-image {
+    width: 100%;
+    max-height: 60vh;
+    imgae-position:cover;
+    object-fit: cover;
+    border-radius: 16px;
+    margin: 50px 0;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+  }
+
+  .article-cover-image:hover {
+    transform: perspective(1000px) rotateX(5deg) rotateY(5deg);
+    box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Buttons */
+  .article-page .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--main-color), var(--main-color-alt));
+    color: white;
+    padding: 18px 36px;
+    border-radius: 12px;
+    text-decoration: none;
+    margin: 40px 0 20px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    box-shadow: 0 10px 30px rgba(67, 97, 238, 0.3);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+    border: none;
+    cursor: pointer;
+  }
+
+  .article-page .button::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+      to bottom right,
+      rgba(255, 255, 255, 0) 45%,
+      rgba(255, 255, 255, 0.8) 50%,
+      rgba(255, 255, 255, 0) 55%
+    );
+    transform: rotate(30deg);
+    transition: all 0.6s ease;
+  }
+
+  .article-page .button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(67, 97, 238, 0.4);
+  }
+
+  .article-page .button:hover::after {
+    left: 100%;
+    top: 100%;
+  }
+
+  /* Blockquotes */
+  .article-page blockquote {
+    position: relative;
+    padding: 40px 50px;
+    margin: 50px 0;
+    background: linear-gradient(135deg, rgba(67, 97, 238, 0.05) 0%, rgba(247, 37, 133, 0.05) 100%);
+    border-left: 6px solid var(--section-color);
+    border-radius: 0 16px 16px 0;
+    font-style: italic;
+    font-size: 1.3rem;
+    line-height: 1.7;
+    color: var(--text-color);
+  }
+
+  .article-page blockquote::before,
+  .article-page blockquote::after {
+    content: '"';
+    font-size: 5rem;
+    color: var(--section-color);
+    opacity: 0.2;
+    position: absolute;
+    line-height: 1;
+  }
+
+  .article-page blockquote::before {
+    top: 20px;
+    left: 20px;
+  }
+
+  .article-page blockquote::after {
+    bottom: 0;
+    right: 20px;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .article-content > * {
+    animation: fadeIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    opacity: 0;
+  }
+
+  .article-content > *:nth-child(1) { animation-delay: 0.1s; }
+  .article-content > *:nth-child(2) { animation-delay: 0.2s; }
+  .article-content > *:nth-child(3) { animation-delay: 0.3s; }
+  .article-content > *:nth-child(4) { animation-delay: 0.4s; }
+  .article-content > *:nth-child(5) { animation-delay: 0.5s; }
+  .article-content > *:nth-child(6) { animation-delay: 0.6s; }
+  .article-content > *:nth-child(7) { animation-delay: 0.7s; }
+  .article-content > *:nth-child(8) { animation-delay: 0.8s; }
+
+  /* Responsive Design */
+  @media (max-width: 992px) {
+    .article-page {
+      padding: 60px 5%;
+    }
+    
+    .article-content {
+      padding: 40px;
+    }
+    
+    .article-page h1 {
+      font-size: 2.8rem;
+    }
+    
+    .article-page h2 {
+      font-size: 2rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .article-page {
+      padding: 40px 20px;
+    }
+    
+    .article-content {
+      padding: 30px;
+    }
+    
+    .article-page h1 {
+      font-size: 2.2rem;
+      padding-bottom: 15px;
+    }
+    
+    .article-page h2 {
+      font-size: 1.8rem;
+    }
+    
+    .article-page h3 {
+      font-size: 1.4rem;
+    }
+    
+    .article-page p {
+      font-size: 1.1rem;
+    }
+    
+    .article-cover-image {
+      margin: 30px 0;
+    }
+  }
+
+  /* Floating decoration elements */
+  .floating-shape {
+    position: fixed;
+    opacity: 0.1;
+    z-index: -1;
+    animation: float 15s infinite ease-in-out;
+  }
+
+  .shape-1 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, var(--main-color) 0%, transparent 70%);
+    top: 10%;
+    right: 5%;
+    animation-delay: 2s;
+  }
+
+  .shape-2 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, var(--section-color) 0%, transparent 70%);
+    bottom: 10%;
+    left: 5%;
+    animation-delay: 4s;
+  }
+</style>
+
+<!-- Add these floating shapes to your HTML -->
+<div class="floating-shape shape-1"></div>
+<div class="floating-shape shape-2"></div>
+
+   <header class="header">
+      <div class="container">
+        <a href="/Sritharan/index.html#" class="logo">
+          <img src="/Sritharan/img/jps2.png" alt="Company Logo" /> Just Perfect Solutionz
+        </a>
+        <nav>
+          <ul class="main-nav">
+            <li><a href="/Sritharan/index.html#home">Home</a></li>
+            <li><a href="/Sritharan/index.html#article">Article</a></li>
+            <li><a href="/Sritharan/index.html#gallery">Gallery</a></li>
+            <li>
+              <a href="/Sritharan/index.html#services">Services</a>
+            </li>
+            <li><a href="/Sritharan/index.html#testimonials">Testimonials</a></li>
+            <!-- <li class="other-links-item">
+              <a href="#">Other Links</a>
+              <div class="mega-menu">
+                <ul class="links">
+                  <li>
+                    <a href="#services"
+                      ><i class="far fa-clipboard"></i> Services</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#testimonials"
+                      ><i class="far fa-comments"></i> Testimonials</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#gallery"><i class="far fa-images"></i> Gallery</a>
+                  </li>
+                  <li>
+                    <a href="#faqs"
+                      ><i class="far fa-question-circle"></i> FAQs</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </li> -->
+            <li class="contact-link"><a href="#contact-us">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+
+   <div class="article-page">
+  <h1>UI/UX Design Services – Build Experiences, Not Just Interfaces</h1>
+  <img
+    src="/Sritharan/img/serv2.jpg"
+    alt="UI/UX Design Cover"
+    class="article-cover-image"
+  />
+
+  <p>
+    At Just perfect solutionz we create intuitive, engaging, and user-focused UI/UX designs that enhance user satisfaction and drive results. Our goal is to turn complex ideas into smooth digital experiences that are beautiful, functional, and easy to use.
+  </p>
+
+  <h2>What is UI/UX Design?</h2>
+  <ul>
+    <li><strong>UI (User Interface) Design:</strong> Focuses on the look and layout — colors, typography, buttons, menus, and icons.</li>
+    <li><strong>UX (User Experience) Design:</strong> Focuses on the user journey — how users interact, navigate, and feel while using your app or website.</li>
+    <li><strong>Combined UI/UX:</strong> Ensures your digital product is visually appealing and seamlessly usable.</li>
+  </ul>
+
+  <h2>Our UI/UX Design Services</h2>
+  <ul>
+    <li><strong>User Research & Wireframing:</strong> Understand user behavior and create layout blueprints for smooth navigation.</li>
+    <li><strong>Visual Design (UI):</strong> Design modern, pixel-perfect interfaces using brand elements for a consistent identity.</li>
+    <li><strong>Prototyping & Interactions:</strong> Create clickable mockups that simulate real user interactions for testing flow and usability.</li>
+    <li><strong>Usability Testing:</strong> Identify friction points through real-user testing and refine before development.</li>
+    <li><strong>Responsive & Mobile-First Design:</strong> Optimize designs for desktop, tablet, and mobile devices for universal access.</li>
+  </ul>
+
+  <h2>Why Invest in UI/UX?</h2>
+  <ul>
+    <li><strong>Increases Retention & Satisfaction:</strong> Users stay longer and are more likely to return.</li>
+    <li><strong>Improves Conversions:</strong> A smoother experience means higher chances of action (like signups or purchases).</li>
+    <li><strong>Saves Development Time:</strong> Fix usability issues early, reducing rework.</li>
+    <li><strong>Strengthens Brand Identity:</strong> A consistent, beautiful design builds recognition and trust.</li>
+  </ul>
+
+
+      <p>
+        By embracing these strategies and trends, you can empower your digital
+        presence in 2025 and drive long-term success with Just perfect
+        solutionz.
+      </p>
+
+      <p style="text-align: center">
+        <a href="/Sritharan/index.html#services" class="button">Back to All Services</a>
+      </p>
+    </div>
+    <div class="footer">
+      <div class="container">
+        <div class="footer-sections">
+          <div class="left-section">
+            <img
+              src="../../img/jps2.png"
+              alt="Just Perfect Solutionz Logo"
+              class="footer-logo"
+            />
+            <span class="company-name footer-company-name"
+              >Just Perfect Solutionz</span
+            >
+            <p>Contact: +91 9943712038</p>
+            <p>Gmail: contact@jpsolutionz.com</p>
+          </div>
+
+          <div class="list-item">
+            <div class="list">
+              <h3>Explore</h3>
+              <ul>
+                <li><a href="../index.html#article">Article</a></li>
+                <li><a href="../index.html#gallery">Gallery</a></li>
+                <li><a href="../index.html#testimonials">Testimonials</a></li>
+                <li><a href="../index.html#services">Services</a></li>
+                <li><a href="../index.html#faqs">FAQs</a></li>
+                <li><a href="../index.html#clients-page">Our Clients</a></li>
+              </ul>
+            </div>
+
+            <div class="list">
+              <h3>Follow Us</h3>
+              <ul class="media">
+                <li>
+                  <a
+                    href="https://instagram.com/the_developer.01"
+                    target="_blank"
+                    ><i class="fa-brands fa-square-instagram"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://facebook.com/thedeveloper03" target="_blank"
+                    ><i class="fa-brands fa-square-facebook"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://twitter.com/the_developer03" target="_blank"
+                    ><i class="fa-brands fa-square-x-twitter"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2025 <b>Just Perfect Solutionz</b> All Rights Reserved</p>
+        </div>
+      </div>
+    </div>
+
+    <a
+      href="https://wa.me/9943712038"
+      class="whatsapp-button floating-button"
+      target="_blank"
+    >
+      <img
+        src="../../img/whatsup1.png"
+        alt="WhatsApp"
+        class="whatsapp-icon"
+        height="60"
+        width="60"
+      />
+    </a>
+
+    <a
+      href="tel:+919943712038"
+      class="contact-button floating-button contact-link"
+    >
+      <img
+        src="../../img/phone1.png"
+        alt="Phone"
+        class="whatsapp-icon"
+        height="60"
+        width="60"
+      />
+    </a>
+
+    <script src="../../script.js"></script>
+  </body>
+</html>
